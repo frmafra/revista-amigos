@@ -1,0 +1,82 @@
+:root{
+  --bordeaux:#6A1B1A;
+  --carmine:#8C2430;
+  --sepia:#6B4E3D;
+  --ivory:#F5EDE2;
+  --graphite:#2B2B2B;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--graphite);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+h1,h2,h3{
+  font-family: "Cormorant Garamond", Garamond, Georgia, serif;
+  margin:0 0 10px 0;
+}
+a{color:var(--bordeaux); text-decoration:none;}
+a:hover{text-decoration:underline;}
+.topbar{
+  background: linear-gradient(90deg, var(--bordeaux), var(--carmine));
+  color:var(--ivory);
+  padding:18px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand-title{font-size:20px; font-weight:700;}
+.brand-sub{opacity:.9; font-size:13px;}
+.nav a{color:var(--ivory); margin-left:14px; opacity:.95;}
+.container{max-width:1100px; margin:0 auto; padding:26px 18px;}
+.footer{padding:24px 18px; text-align:center; color:#5a5a5a;}
+.hero{
+  padding:34px;
+  border:1px solid rgba(0,0,0,.08);
+  background:#fff;
+  border-radius:14px;
+}
+.btn{
+  display:inline-block;
+  padding:10px 14px;
+  background:var(--bordeaux);
+  color:var(--ivory);
+  border-radius:10px;
+  margin-top:10px;
+}
+.card{
+  padding:22px;
+  border:1px solid rgba(0,0,0,.08);
+  background:#fff;
+  border-radius:14px;
+}
+.muted{opacity:.75;}
+.error{color:#b00020;}
+.grid-links{display:grid; gap:10px; margin-top:14px;}
+.grid-links a{padding:12px 12px; background:rgba(106,27,26,.05); border-radius:10px;}
+.page-head{margin-bottom:14px;}
+.subtitle{margin:0; opacity:.8;}
+.cover img{width:100%; border-radius:14px; border:1px solid rgba(0,0,0,.08);}
+.cover figcaption{opacity:.75; font-size:13px; margin-top:8px;}
+.grid3{
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:18px;
+  margin-top:18px;
+}
+.sidebox{
+  padding:14px;
+  border-radius:14px;
+  background:rgba(107,78,61,.06);
+  border:1px solid rgba(0,0,0,.06);
+}
+.side-title{font-weight:700; margin-bottom:8px;}
+.side-item{margin:8px 0;}
+.form{display:grid; gap:8px; margin-top:10px;}
+input, textarea{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(0,0,0,.16);
+  background:#fff;
+}

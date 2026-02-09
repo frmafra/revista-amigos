@@ -1,0 +1,12 @@
+<%- include("layout", { pageTitle: "Edição " + edition, body: `
+<section class="card">
+  <h1>Edição ${edition}</h1>
+  <p class="muted">Páginas semanais — narrativa viva.</p>
+  <div class="grid-links">
+    <a href="/edicao/${edition}/semana/1">Semana 1 — Abertura + Taça</a>
+    <a href="/edicao/${edition}/semana/2">Semana 2 — Crônica de Viagem</a>
+    <a href="/edicao/${edition}/semana/3">Semana 3 — Curadoria & Harmonizações</a>
+    <a href="/edicao/${edition}/semana/4">Semana 4 — Conversa & Memórias</a>
+  </div>
+</section>
+` }) %>

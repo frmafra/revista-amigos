@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><%= pageTitle || "Revista de Amigos" %></title>
+  <link rel="stylesheet" href="/public/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">Revista de Amigos</div>
+      <div class="brand-sub">Ideia, Estrada e Taça</div>
+    </div>
+    <nav class="nav">
+      <a href="/">Início</a>
+      <a href="/edicao/1">Edição 1</a>
+      <a href="/admin">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <%- body %>
+  </main>
+
+  <footer class="footer">
+    <div>© Revista de Amigos — artesanal, sem pressa.</div>
+  </footer>
+</body>
+</html>

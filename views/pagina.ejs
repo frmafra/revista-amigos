@@ -1,0 +1,28 @@
+<%- include("layout", { pageTitle: meta.title, body: `
+<article class="page">
+  <div class="page-head">
+    <h1>${meta.title}</h1>
+    <p class="subtitle">${meta.subtitle || ""}</p>
+  </div>
+
+  ${meta.coverImage ? `
+  <figure class="cover">
+    <img src="${meta.coverImage}" alt="${meta.altText || ""}" />
+    ${meta.altText ? `<figcaption>${meta.altText}</figcaption>` : ""}
+  </figure>` : ""}
+
+  <div class="grid3">
+    <div class="col span2">
+      <div class="content">${contentHtml}</div>
+    </div>
+    <aside class="col">
+      <div class="sidebox">
+        <div class="side-title">Edição ${edition} • Semana ${week}</div>
+        <div class="side-item">Paleta: bordô, carmim, sépia, marfim, grafite</div>
+        <div class="side-item">Voz: Cronista da Taça</div>
+        <div class="side-item muted">Atualizado: ${meta.updatedAt || ""}</div>
+      </div>
+    </aside>
+  </div>
+</article>
+` }) %>

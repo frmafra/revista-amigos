@@ -1,0 +1,32 @@
+<%- include("layout", { pageTitle: "Admin", body: `
+<section class="card">
+  <h1>Painel</h1>
+
+  <h2>Upload de imagem</h2>
+  <form class="form" method="post" action="/admin/upload" enctype="multipart/form-data">
+    <input type="file" name="image" />
+    <button class="btn" type="submit">Enviar</button>
+  </form>
+
+  <h2>Salvar página (Markdown)</h2>
+  <form class="form" method="post" action="/admin/save">
+    <label>Edição</label>
+    <input name="edition" value="1" />
+    <label>Semana</label>
+    <input name="week" value="1" />
+    <label>Título</label>
+    <input name="title" />
+    <label>Subtítulo</label>
+    <input name="subtitle" />
+    <label>Imagem de capa (URL)</label>
+    <input name="coverImage" placeholder="/uploads/..." />
+    <label>Alt-text</label>
+    <input name="altText" />
+    <label>Conteúdo (Markdown)</label>
+    <textarea name="md" rows="18"></textarea>
+    <button class="btn" type="submit">Salvar</button>
+  </form>
+
+  ${(uploaded) ? `<p class="muted">✅ Upload: ${uploaded}</p>` : ""}
+</section>
+` }) %>
